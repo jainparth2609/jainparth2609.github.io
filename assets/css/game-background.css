@@ -1,0 +1,264 @@
+body.game-background {
+	--game-grass: #228b23;
+	--game-road: #3c3c3c;
+	--game-road-dark: #252a29;
+	--game-car: #ed174c;
+	--game-line: #ffffff;
+	--game-border: rgba(255, 255, 255, 0.16);
+	--game-muted: rgba(255, 255, 255, 0.68);
+
+	background-color: var(--game-road-dark);
+	background-image:
+		linear-gradient(rgba(16, 29, 18, 0.78), rgba(18, 24, 23, 0.88)),
+		url("../../images/retro-racer-bg.svg");
+	background-size: auto, cover;
+	background-attachment: fixed, fixed;
+	background-position: center, center;
+	color: var(--game-line);
+}
+
+body.game-background #wrapper > header {
+	background-color: var(--game-grass);
+	background-image:
+		linear-gradient(rgba(25, 32, 29, 0.18), rgba(25, 32, 29, 0.42)),
+		url("../../images/pygame-header.png");
+	background-size: auto, min(100vw, 720px) auto;
+	background-attachment: fixed, fixed;
+	background-position: center, center;
+	background-repeat: no-repeat;
+}
+
+body.game-background #header {
+	background-color: rgba(37, 42, 41, 0.96);
+	border-bottom: 2px solid var(--game-grass);
+}
+
+body.game-background #header h1 a,
+body.game-background #header nav a {
+	color: var(--game-line);
+}
+
+body.game-background #header nav a:hover {
+	color: #8bea88;
+}
+
+body.game-background #menu {
+	background: rgba(16, 22, 18, 0.9);
+}
+
+body.game-background #menu .inner {
+	background: var(--game-road);
+	box-shadow: inset 0 0 0 2px var(--game-grass);
+}
+
+body.game-background #menu h2 {
+	border-bottom-color: var(--game-border);
+}
+
+body.game-background #menu .links li a:hover {
+	background: var(--game-grass);
+	color: var(--game-line);
+}
+
+body.game-background #wrapper > header h2,
+body.game-background h1.major,
+body.game-background h2.major,
+body.game-background h3.major,
+body.game-background h4.major,
+body.game-background h5.major,
+body.game-background h6.major {
+	border-bottom-color: var(--game-grass);
+}
+
+body.game-background #wrapper > header h2,
+body.game-background h1,
+body.game-background h2,
+body.game-background h3,
+body.game-background h4 {
+	text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+body.game-background h1,
+body.game-background h2,
+body.game-background h3,
+body.game-background h4,
+body.game-background h5,
+body.game-background h6 {
+	font-family: "Courier New", monospace;
+	font-weight: 700;
+}
+
+body.game-background a:not(.button) {
+	color: #ff6a8a;
+	border-bottom-color: rgba(255, 106, 138, 0.55);
+}
+
+body.game-background a:not(.button):hover {
+	color: #9af394 !important;
+}
+
+body.game-background .wrapper {
+	background-color: var(--game-road-dark);
+}
+
+body.game-background .wrapper:before,
+body.game-background .wrapper:after {
+	background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%23252a29' /%3E%3C/svg%3E");
+}
+
+body.game-background .wrapper:before,
+body.game-background .wrapper:after {
+	box-shadow: inset 0 -1px 0 0 var(--game-road-dark), 0 1px 0 0 var(--game-road-dark);
+}
+
+body.game-background .box:not(.alt),
+body.game-background .features article {
+	background-color: rgba(60, 60, 60, 0.88);
+	border: 1px solid var(--game-border);
+	box-shadow: inset 0 3px 0 rgba(34, 139, 35, 0.7);
+}
+
+body.game-background .features article .image {
+	border-bottom: 2px solid var(--game-car);
+}
+
+body.game-background hr,
+body.game-background ul.alt li {
+	border-bottom-color: var(--game-border);
+}
+
+body.game-background .icon:not(.brands):before,
+body.game-background .icons a:before {
+	color: var(--game-grass);
+}
+
+body.game-background blockquote {
+	border-left-color: var(--game-car);
+	background: rgba(255, 255, 255, 0.035);
+}
+
+body.game-background pre {
+	background: rgba(0, 0, 0, 0.28);
+	border: 1px solid var(--game-border);
+	border-left: 3px solid var(--game-grass);
+}
+
+body.game-background code {
+	background: rgba(255, 255, 255, 0.08);
+}
+
+body.game-background table,
+body.game-background table tbody tr,
+body.game-background table td,
+body.game-background table th {
+	border-color: var(--game-border);
+}
+
+body.game-background table tbody tr:nth-child(2n + 1) {
+	background-color: rgba(34, 139, 35, 0.1);
+}
+
+body.game-background table thead,
+body.game-background table tfoot {
+	border-bottom-color: var(--game-grass);
+	border-top-color: var(--game-grass);
+}
+
+body.game-background input[type="text"],
+body.game-background input[type="password"],
+body.game-background input[type="email"],
+body.game-background input[type="tel"],
+body.game-background select,
+body.game-background textarea {
+	background-color: rgba(0, 0, 0, 0.22);
+	border-color: var(--game-border);
+}
+
+body.game-background input[type="text"]:focus,
+body.game-background input[type="password"]:focus,
+body.game-background input[type="email"]:focus,
+body.game-background input[type="tel"]:focus,
+body.game-background select:focus,
+body.game-background textarea:focus {
+	border-color: var(--game-grass);
+	box-shadow: 0 0 0 1px var(--game-grass);
+}
+
+body.game-background select option {
+	background: var(--game-road-dark);
+}
+
+body.game-background input[type="checkbox"] + label:before,
+body.game-background input[type="radio"] + label:before {
+	background: rgba(0, 0, 0, 0.22);
+	border-color: var(--game-border);
+}
+
+body.game-background input[type="checkbox"]:checked + label:before,
+body.game-background input[type="radio"]:checked + label:before {
+	background: var(--game-grass);
+	border-color: var(--game-grass);
+	color: var(--game-line);
+}
+
+body.game-background input[type="checkbox"]:focus + label:before,
+body.game-background input[type="radio"]:focus + label:before {
+	border-color: var(--game-car);
+}
+
+body.game-background input[type="submit"],
+body.game-background input[type="reset"],
+body.game-background input[type="button"],
+body.game-background button,
+body.game-background .button {
+	box-shadow: inset 0 0 0 2px var(--game-grass);
+	font-family: "Courier New", monospace;
+}
+
+body.game-background input[type="submit"]:hover,
+body.game-background input[type="reset"]:hover,
+body.game-background input[type="button"]:hover,
+body.game-background button:hover,
+body.game-background .button:hover {
+	background-color: rgba(34, 139, 35, 0.2);
+}
+
+body.game-background input[type="submit"].primary,
+body.game-background input[type="reset"].primary,
+body.game-background input[type="button"].primary,
+body.game-background button.primary,
+body.game-background .button.primary {
+	background-color: var(--game-car);
+	box-shadow: none;
+}
+
+body.game-background input[type="submit"].primary:hover,
+body.game-background input[type="reset"].primary:hover,
+body.game-background input[type="button"].primary:hover,
+body.game-background button.primary:hover,
+body.game-background .button.primary:hover {
+	background-color: #ff3d68;
+}
+
+body.game-background .pagination .page.active {
+	background-color: var(--game-grass);
+	box-shadow: none;
+}
+
+body.game-background #footer {
+	background-color: var(--game-road-dark);
+	background-image:
+		linear-gradient(rgba(20, 32, 21, 0.82), rgba(24, 29, 28, 0.92)),
+		url("../../images/retro-racer-bg.svg");
+	background-size: auto, cover;
+	background-position: center, center;
+}
+
+body.game-background #footer .copyright,
+body.game-background #footer .copyright li {
+	border-color: var(--game-border);
+}
+
+body.game-background #footer .copyright li {
+	color: var(--game-muted);
+}
