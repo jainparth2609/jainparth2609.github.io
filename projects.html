@@ -1,10 +1,10 @@
 <!DOCTYPE HTML>
 <html lang="en">
 	<head>
-		<title>Future Projects &amp; Interests - CarDoge</title>
+		<title>Projects &amp; Interests - CarDoge</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="A space for future projects and interests." />
+		<meta name="description" content="Final project, future projects, and engineering interests." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/game-background.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
@@ -13,25 +13,164 @@
 		<div id="page-wrapper">
 			<header id="header">
 				<h1><a href="index.html">CarDoge</a></h1>
-				<nav><a href="index.html">Back to the game</a></nav>
+				<nav>
+					<a href="#projects-section">Projects</a>
+					<a href="#interests-section">Interests</a>
+					<a href="index.html">Back to the game</a>
+				</nav>
 			</header>
 
 			<section id="wrapper">
 				<header class="projects-hero">
 					<div class="inner">
-						<p class="eyebrow">WHAT'S NEXT</p>
-						<h2>FUTURE PROJECTS &amp; INTERESTS</h2>
+						<p class="eyebrow">PORTFOLIO SHOWCASE</p>
+						<h2>PROJECTS &amp; INTERESTS</h2>
+						<p class="hero-copy">Featuring my final Python manufacturing execution system (MES) project alongside core technical focus areas.</p>
 						<img class="projects-banner" src="images/retro-racer-bg.svg" alt="A retro road leading toward a sunset" />
 					</div>
 				</header>
 
 				<div class="wrapper">
-					<div class="inner projects-sections">
-						<section class="project-placeholder" aria-labelledby="future-projects-title">
-							<h3 id="future-projects-title" class="major">FUTURE PROJECTS</h3>
+					<div class="inner">
+						<div class="section-tabs" role="tablist" aria-label="Projects and Interests sections">
+							<button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="all">All</button>
+							<button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="projects">Projects</button>
+							<button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="interests">Interests</button>
+						</div>
+
+						<section id="projects-section" class="portfolio-section" data-tab-panel="projects" aria-labelledby="projects-title">
+							<div class="section-header">
+								<p class="section-eyebrow">FEATURED FINAL PROJECT</p>
+								<h3 id="projects-title" class="major">PROJECTS</h3>
+							</div>
+
+							<article class="final-project-card">
+								<div class="project-hero-grid">
+									<div class="project-visual">
+										<img src="images/skateboard-production-line.png" alt="Animated conveyor layout of the Skateboard Production Line showing Make Deck, Make Trucks, Make Wheels, Make Bearings, Part QC, Bins, Assembly, Final QC, Package, and Shipped stations" />
+										<p class="visual-caption">Conveyor simulation rendered by <code>anim.py</code> showing the 4 component lanes feeding Assembly, Final QC, Packaging, and Shipped.</p>
+									</div>
+
+									<div class="project-summary">
+										<p class="project-badge">FINAL PROJECT · PYTHON &amp; TELEMETRY</p>
+										<h4>Skateboard Production Line — MES &amp; E10 Telemetry</h4>
+										<p>A full Python simulation and Manufacturing Execution System (MES) for a four-component skateboard manufacturing and assembly line (<code>deck</code>, <code>trucks</code>, <code>wheels</code>, <code>bearings</code> &rarr; <code>Skateboard</code>). It combines object-oriented station modeling, multi-order queue scheduling, part-to-board genealogy, PID thermal curing control, PDF production reports, conveyor animation, and Dockerized InfluxDB + Grafana live telemetry.</p>
+
+										<div class="tech-tags" aria-label="Technologies used">
+											<span>Python</span>
+											<span>Tkinter HMI</span>
+											<span>OOP &amp; Threading</span>
+											<span>PID Control</span>
+											<span>ReportLab PDF</span>
+											<span>Pillow GIF</span>
+											<span>Docker Compose</span>
+											<span>InfluxDB</span>
+											<span>Grafana</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="pipeline-strip" aria-label="Seven production stages">
+									<div class="pipeline-step">
+										<span class="step-num">01</span>
+										<strong>Make Parts</strong>
+										<span>Deck, trucks, wheels &amp; bearings</span>
+									</div>
+									<div class="pipeline-step">
+										<span class="step-num">02</span>
+										<strong>Part QC</strong>
+										<span>Reject defects &amp; log reasons</span>
+									</div>
+									<div class="pipeline-step">
+										<span class="step-num">03</span>
+										<strong>Ready Bins</strong>
+										<span>Buffer full 4-part sets</span>
+									</div>
+									<div class="pipeline-step">
+										<span class="step-num">04</span>
+										<strong>Assembly</strong>
+										<span>4 components &rarr; 1 board</span>
+									</div>
+									<div class="pipeline-step">
+										<span class="step-num">05</span>
+										<strong>Final QC</strong>
+										<span>Inspect assembled board</span>
+									</div>
+									<div class="pipeline-step">
+										<span class="step-num">06</span>
+										<strong>Package</strong>
+										<span>Wrap &amp; record genealogy</span>
+									</div>
+									<div class="pipeline-step">
+										<span class="step-num">07</span>
+										<strong>Shipped</strong>
+										<span>Update KPIs &amp; telemetry</span>
+									</div>
+								</div>
+
+								<div class="project-highlights">
+									<article class="highlight-card">
+										<h5>MES Queue &amp; Traceability</h5>
+										<p>Thread-safe MES state tracks up to 12 configurable work orders, custom part-grade recipes (saved in <code>wo_presets.json</code>), a live Quality Rejection Log, and a parent-child Genealogy &amp; Traceability tree linking every shipped board to its four traced components.</p>
+									</article>
+									<article class="highlight-card">
+										<h5>E10 HMI &amp; PID Thermal Control</h5>
+										<p>Interactive Tkinter operator dashboard with 0.5x&ndash;4x speed controls, <code>+ Add Work Order</code> batch queueing, and a PID-controlled deck-press resin curing heater (65.0&nbsp;&deg;C setpoint) featuring a &lt; 55&nbsp;&deg;C fault alarm that halts production until recovered.</p>
+									</article>
+									<article class="highlight-card">
+										<h5>OOP Line &amp; Quality Gates</h5>
+										<p>Built around an abstract <code>Station</code> hierarchy (<code>ComponentMaker</code>, <code>QualityControl</code>, <code>AssemblyStation</code>, <code>FinalInspection</code>, <code>Packaging</code>) supporting <code>Standard</code> and <code>Pro</code> board setups, machine IDs, timestamps, and defect-rate multipliers.</p>
+									</article>
+									<article class="highlight-card">
+										<h5>PDF Reporting &amp; Live Telemetry</h5>
+										<p>Exports ReportLab PDF summaries of KPIs, work orders, rejections, and genealogy, generates a 260-frame conveyor GIF (<code>anim.py</code>), and streams real-time metrics to InfluxDB and Grafana via the <code>e10/</code> Docker Compose stack.</p>
+									</article>
+								</div>
+
+								<div class="module-map">
+									<h5 class="major">SYSTEM ARCHITECTURE &amp; FILES</h5>
+									<ul class="module-list">
+										<li><code>prod.py</code><span>OOP production line, <code>BoardType</code>, stations, serial &amp; defect tracking</span></li>
+										<li><code>mes.py</code><span>Thread-safe MES state, archived orders, rejects &amp; board genealogy</span></li>
+										<li><code>work_orders.py</code><span><code>PART_CATALOG</code> variants, <code>WorkOrder</code>, recipe presets &amp; dialog</span></li>
+										<li><code>mes_hmi.py</code><span>Full MES dashboard with queue setup, pipeline &amp; traceability tabs</span></li>
+										<li><code>hmi.py</code><span>Standalone E10 HMI with PID heater control, alarm &amp; InfluxDB writer</span></li>
+										<li><code>report_pdf.py</code><span>ReportLab generator for overall production summary PDF reports</span></li>
+										<li><code>anim.py</code><span>Pillow renderer producing <code>skateboard_production_line.gif</code></span></li>
+										<li><code>e10/</code><span>Docker Compose stack (<code>table-e10</code>, <code>influxdb</code>, <code>grafana</code>)</span></li>
+									</ul>
+								</div>
+							</article>
 						</section>
-						<section class="project-placeholder" aria-labelledby="interests-title">
-							<h3 id="interests-title" class="major">INTERESTS</h3>
+
+						<section id="interests-section" class="portfolio-section" data-tab-panel="interests" aria-labelledby="interests-title">
+							<div class="section-header">
+								<p class="section-eyebrow">TECHNICAL FOCUS</p>
+								<h3 id="interests-title" class="major">INTERESTS</h3>
+							</div>
+
+							<div class="interests-grid">
+								<article class="interest-card">
+									<span class="card-icon" aria-hidden="true">01</span>
+									<h4>Manufacturing Simulation &amp; MES</h4>
+									<p>Modeling multi-stage production pipelines, work-order scheduling, quality inspection gates, and full component-to-product traceability in Python.</p>
+								</article>
+								<article class="interest-card">
+									<span class="card-icon" aria-hidden="true">02</span>
+									<h4>Control Loops &amp; Telemetry</h4>
+									<p>Designing closed-loop PID thermal controllers, fault detection alarms, and live time-series monitoring stacks with Docker, InfluxDB, and Grafana.</p>
+								</article>
+								<article class="interest-card">
+									<span class="card-icon" aria-hidden="true">03</span>
+									<h4>Desktop HMIs &amp; Data Reporting</h4>
+									<p>Building multithreaded Tkinter operator dashboards with live canvas visualizations and automated PDF reporting using ReportLab and Pillow.</p>
+								</article>
+								<article class="interest-card">
+									<span class="card-icon" aria-hidden="true">04</span>
+									<h4>Retro Arcade Games</h4>
+									<p>Creating fast-paced 2D arcade experiences with Pygame, including <a href="index.html">CarDoge - Retro Edition</a>, and interactive web showcases.</p>
+								</article>
+							</div>
 						</section>
 					</div>
 				</div>
@@ -39,7 +178,7 @@
 
 			<footer id="footer">
 				<div class="inner">
-					<p class="footer-title">CAR DODGE <span>///</span> WHAT'S NEXT</p>
+					<p class="footer-title">CAR DODGE <span>///</span> PROJECTS &amp; INTERESTS</p>
 					<ul class="copyright">
 						<li>&copy; CarDoge</li>
 						<li><a href="index.html">Return to the game</a></li>
@@ -53,5 +192,38 @@
 		<script src="assets/js/breakpoints.min.js"></script>
 		<script src="assets/js/util.js"></script>
 		<script src="assets/js/main.js"></script>
+		<script>
+			(function () {
+				var buttons = document.querySelectorAll(".section-tabs .tab-btn");
+				var panels = document.querySelectorAll("[data-tab-panel]");
+				if (!buttons.length || !panels.length) {
+					return;
+				}
+
+				function activateTab(tabName) {
+					buttons.forEach(function (btn) {
+						var active = btn.getAttribute("data-tab") === tabName;
+						btn.classList.toggle("is-active", active);
+						btn.setAttribute("aria-selected", active ? "true" : "false");
+					});
+					panels.forEach(function (panel) {
+						var show = tabName === "all" || panel.getAttribute("data-tab-panel") === tabName;
+						panel.hidden = !show;
+					});
+				}
+
+				buttons.forEach(function (btn) {
+					btn.addEventListener("click", function () {
+						activateTab(btn.getAttribute("data-tab"));
+					});
+				});
+
+				document.querySelectorAll('a[href="#projects-section"], a[href="#interests-section"]').forEach(function (link) {
+					link.addEventListener("click", function () {
+						activateTab("all");
+					});
+				});
+			})();
+		</script>
 	</body>
 </html>
