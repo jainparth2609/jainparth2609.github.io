@@ -1,10 +1,10 @@
 <!DOCTYPE HTML>
 <html lang="en">
 	<head>
-		<title>Projects &amp; Interests - CarDoge</title>
+		<title>Projects - CarDoge</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Final project, future projects, and engineering interests." />
+		<meta name="description" content="Final project and portfolio projects." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/game-background.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
@@ -15,7 +15,6 @@
 				<h1><a href="index.html">CarDoge</a></h1>
 				<nav>
 					<a href="#projects-section">Projects</a>
-					<a href="#interests-section">Interests</a>
 					<a href="index.html">Back to the game</a>
 				</nav>
 			</header>
@@ -24,21 +23,15 @@
 				<header class="projects-hero">
 					<div class="inner">
 						<p class="eyebrow">PORTFOLIO SHOWCASE</p>
-						<h2>PROJECTS &amp; INTERESTS</h2>
-						<p class="hero-copy">Featuring my final Python manufacturing execution system (MES) project alongside core technical focus areas.</p>
+						<h2>PROJECTS</h2>
+						<p class="hero-copy">Featuring my final Python manufacturing execution system (MES) project.</p>
 						<img class="projects-banner" src="images/retro-racer-bg.svg" alt="A retro road leading toward a sunset" />
 					</div>
 				</header>
 
 				<div class="wrapper">
 					<div class="inner">
-						<div class="section-tabs" role="tablist" aria-label="Projects and Interests sections">
-							<button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="all">All</button>
-							<button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="projects">Projects</button>
-							<button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="interests">Interests</button>
-						</div>
-
-						<section id="projects-section" class="portfolio-section" data-tab-panel="projects" aria-labelledby="projects-title">
+						<section id="projects-section" class="portfolio-section" aria-labelledby="projects-title">
 							<div class="section-header">
 								<p class="section-eyebrow">FEATURED FINAL PROJECT</p>
 								<h3 id="projects-title" class="major">PROJECTS</h3>
@@ -127,6 +120,95 @@
 									</article>
 								</div>
 
+								<div class="project-gallery">
+									<div class="gallery-header">
+										<div>
+											<h5 class="major">OPERATOR HMI &amp; GRAFANA TELEMETRY GALLERY</h5>
+											<p class="gallery-subtitle">Click any screenshot to enlarge it.</p>
+										</div>
+									</div>
+
+									<p class="gallery-group-label">TKINTER OPERATOR HMIS</p>
+									<div class="gallery-grid gallery-grid-hmi">
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/hmi-operator.jpg" data-lightbox-caption="Operator HMI — Continuous production run with 5 shipped boards, 89.3% QC pass rate, 7-stage pipeline diagram, and live Quality Rejection Log.">
+												<img src="images/hmi-operator.jpg" alt="Skateboard Production Line Operator HMI showing 5 shipped boards, 3 rejects, 89.3% QC pass rate, 7-stage live production flow, and Quality Rejection Log" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Operator HMI — Live Production Flow</strong>
+												<span>Tracks shipped boards, QC pass rate, active batch queueing, and the live Quality Rejection Log.</span>
+											</figcaption>
+										</figure>
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/hmi-e10-pid.jpg" data-lightbox-caption="Operator HMI (E10) — Adds PID-controlled Deck Press Resin Curing Heater (56.9 °C adjusting toward 65.0 °C setpoint, 100% heater output) alongside 13 shipped boards and 95.8% QC pass rate.">
+												<img src="images/hmi-e10-pid.jpg" alt="Skateboard Production Line E10 Operator HMI showing Deck Press Resin Curing Heater PID controls at 56.9 °C, 13 shipped boards, and ready bins" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Operator HMI (E10) — PID Curing Control</strong>
+												<span>Monitors deck press resin curing temperature, PID heater output, fault alarm state, and ready part bins.</span>
+											</figcaption>
+										</figure>
+									</div>
+
+									<p class="gallery-group-label">GRAFANA &amp; INFLUXDB LIVE TELEMETRY</p>
+									<div class="gallery-grid gallery-grid-grafana">
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/grafana-kpis.png" data-lightbox-caption="Grafana KPI Overview — Live Skateboards Shipped (13 / 333), Rejected Items (3 / 29), and Production Yield % (95.8% / 92.0%) for skateboard-hmi and table-e10.">
+												<img src="images/grafana-kpis.png" alt="Grafana KPI panels showing Skateboards Shipped (13 and 333), Rejected Items (3 and 29), and Production Yield percentages (95.8% and 92.0%)" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Production KPIs</strong>
+												<span>Compares shipped boards, rejected items, and yield % across <code>skateboard-hmi</code> and <code>table-e10</code>.</span>
+											</figcaption>
+										</figure>
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/grafana-temp-gauges.png" data-lightbox-caption="Grafana Thermal Gauges &amp; Alarm — Deck Press Curing Temp (65.0 °C and 63.0 °C) and Thermal Fault Alarm status showing OK (Temp Safe).">
+												<img src="images/grafana-temp-gauges.png" alt="Grafana Deck Press Curing Temperature gauges reading 65.0 °C and 63.0 °C with Thermal Fault Alarm showing OK (Temp Safe)" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Curing Temp &amp; Fault Alarm</strong>
+												<span>Real-time temperature gauges and safe/fault alarm status for both telemetry streams.</span>
+											</figcaption>
+										</figure>
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/grafana-temp-setpoint.png" data-lightbox-caption="Grafana Time Series — Deck Press Curing Temperature vs 65 °C Setpoint, capturing cooling drops below the 55 °C fault threshold and PID recovery.">
+												<img src="images/grafana-temp-setpoint.png" alt="Grafana time-series chart of Deck Press Curing Temperature versus Setpoint in °C showing cooling dips and PID recovery" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Curing Temperature vs Setpoint (&deg;C)</strong>
+												<span>Tracks thermal response against the 65&nbsp;&deg;C target and fault dips below 55&nbsp;&deg;C.</span>
+											</figcaption>
+										</figure>
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/grafana-pid-heater.png" data-lightbox-caption="Grafana Time Series — PID Heater Output (%) &amp; Heater Status (heater_ok), illustrating heater trips and closed-loop PID recovery.">
+												<img src="images/grafana-pid-heater.png" alt="Grafana time-series chart of PID Heater Output percentage and Heater Status for skateboard-hmi and table-e10" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>PID Heater Output &amp; Status</strong>
+												<span>Visualizes percentage heater modulation alongside <code>heater_ok</code> trip intervals.</span>
+											</figcaption>
+										</figure>
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/grafana-state-timeline.png" data-lightbox-caption="Grafana State Timeline — Machine Operating State Timeline tracking Standby, Productive, and Fault intervals across lines.">
+												<img src="images/grafana-state-timeline.png" alt="Grafana Machine Operating State Timeline showing Standby, Productive, and Fault states for skateboard-hmi and table-e10" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Machine Operating State Timeline</strong>
+												<span>Logs <code>Standby</code>, <code>Productive</code>, and <code>Fault</code> state transitions over time.</span>
+											</figcaption>
+										</figure>
+										<figure class="gallery-card">
+											<button type="button" class="gallery-trigger" data-lightbox-src="images/grafana-shipped-vs-rejected.png" data-lightbox-caption="Grafana Time Series — Cumulative Skateboards Shipped vs Rejected Items streamed into InfluxDB.">
+												<img src="images/grafana-shipped-vs-rejected.png" alt="Grafana time-series chart of Skateboards Shipped versus Rejected Items over time" loading="lazy" />
+											</button>
+											<figcaption>
+												<strong>Shipped vs Rejected Over Time</strong>
+												<span>Monitors cumulative throughput versus quality rejections during continuous runs.</span>
+											</figcaption>
+										</figure>
+									</div>
+								</div>
+
 								<div class="module-map">
 									<h5 class="major">SYSTEM ARCHITECTURE &amp; FILES</h5>
 									<ul class="module-list">
@@ -142,49 +224,26 @@
 								</div>
 							</article>
 						</section>
-
-						<section id="interests-section" class="portfolio-section" data-tab-panel="interests" aria-labelledby="interests-title">
-							<div class="section-header">
-								<p class="section-eyebrow">TECHNICAL FOCUS</p>
-								<h3 id="interests-title" class="major">INTERESTS</h3>
-							</div>
-
-							<div class="interests-grid">
-								<article class="interest-card">
-									<span class="card-icon" aria-hidden="true">01</span>
-									<h4>Manufacturing Simulation &amp; MES</h4>
-									<p>Modeling multi-stage production pipelines, work-order scheduling, quality inspection gates, and full component-to-product traceability in Python.</p>
-								</article>
-								<article class="interest-card">
-									<span class="card-icon" aria-hidden="true">02</span>
-									<h4>Control Loops &amp; Telemetry</h4>
-									<p>Designing closed-loop PID thermal controllers, fault detection alarms, and live time-series monitoring stacks with Docker, InfluxDB, and Grafana.</p>
-								</article>
-								<article class="interest-card">
-									<span class="card-icon" aria-hidden="true">03</span>
-									<h4>Desktop HMIs &amp; Data Reporting</h4>
-									<p>Building multithreaded Tkinter operator dashboards with live canvas visualizations and automated PDF reporting using ReportLab and Pillow.</p>
-								</article>
-								<article class="interest-card">
-									<span class="card-icon" aria-hidden="true">04</span>
-									<h4>Retro Arcade Games</h4>
-									<p>Creating fast-paced 2D arcade experiences with Pygame, including <a href="index.html">CarDoge - Retro Edition</a>, and interactive web showcases.</p>
-								</article>
-							</div>
-						</section>
 					</div>
 				</div>
 			</section>
 
 			<footer id="footer">
 				<div class="inner">
-					<p class="footer-title">CAR DODGE <span>///</span> PROJECTS &amp; INTERESTS</p>
+					<p class="footer-title">CAR DODGE <span>///</span> PROJECTS</p>
 					<ul class="copyright">
 						<li>&copy; CarDoge</li>
 						<li><a href="index.html">Return to the game</a></li>
 					</ul>
 				</div>
 			</footer>
+		</div>
+		<div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+			<div class="lightbox-dialog">
+				<button type="button" class="lightbox-close" aria-label="Close image preview">Close</button>
+				<img id="lightbox-img" src="" alt="" />
+				<p id="lightbox-caption"></p>
+			</div>
 		</div>
 		<script src="assets/js/jquery.min.js"></script>
 		<script src="assets/js/jquery.scrollex.min.js"></script>
@@ -194,34 +253,50 @@
 		<script src="assets/js/main.js"></script>
 		<script>
 			(function () {
-				var buttons = document.querySelectorAll(".section-tabs .tab-btn");
-				var panels = document.querySelectorAll("[data-tab-panel]");
-				if (!buttons.length || !panels.length) {
+				var lightbox = document.getElementById("image-lightbox");
+				var lightboxImg = document.getElementById("lightbox-img");
+				var lightboxCaption = document.getElementById("lightbox-caption");
+				var closeBtn = lightbox ? lightbox.querySelector(".lightbox-close") : null;
+				if (!lightbox || !lightboxImg || !lightboxCaption || !closeBtn) {
 					return;
 				}
 
-				function activateTab(tabName) {
-					buttons.forEach(function (btn) {
-						var active = btn.getAttribute("data-tab") === tabName;
-						btn.classList.toggle("is-active", active);
-						btn.setAttribute("aria-selected", active ? "true" : "false");
-					});
-					panels.forEach(function (panel) {
-						var show = tabName === "all" || panel.getAttribute("data-tab-panel") === tabName;
-						panel.hidden = !show;
-					});
+				function openLightbox(src, alt, caption) {
+					lightboxImg.src = src;
+					lightboxImg.alt = alt;
+					lightboxCaption.textContent = caption || alt || "";
+					lightbox.hidden = false;
+					document.body.classList.add("is-lightbox-open");
+					closeBtn.focus();
 				}
 
-				buttons.forEach(function (btn) {
-					btn.addEventListener("click", function () {
-						activateTab(btn.getAttribute("data-tab"));
+				function closeLightbox() {
+					lightbox.hidden = true;
+					lightboxImg.src = "";
+					document.body.classList.remove("is-lightbox-open");
+				}
+
+				document.querySelectorAll(".gallery-trigger").forEach(function (trigger) {
+					trigger.addEventListener("click", function () {
+						var img = trigger.querySelector("img");
+						openLightbox(
+							trigger.getAttribute("data-lightbox-src"),
+							img ? img.getAttribute("alt") : "",
+							trigger.getAttribute("data-lightbox-caption")
+						);
 					});
 				});
 
-				document.querySelectorAll('a[href="#projects-section"], a[href="#interests-section"]').forEach(function (link) {
-					link.addEventListener("click", function () {
-						activateTab("all");
-					});
+				closeBtn.addEventListener("click", closeLightbox);
+				lightbox.addEventListener("click", function (event) {
+					if (event.target === lightbox) {
+						closeLightbox();
+					}
+				});
+				document.addEventListener("keydown", function (event) {
+					if (event.key === "Escape" && !lightbox.hidden) {
+						closeLightbox();
+					}
 				});
 			})();
 		</script>
